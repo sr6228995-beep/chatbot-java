@@ -48,7 +48,7 @@ public class DBHelper {
         }
         return result;
     }
-
+  //
     public static boolean executeQuery(String query) {
         openConnection();
         boolean result = false;
